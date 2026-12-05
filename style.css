@@ -1,0 +1,158 @@
+
+/* Basic Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #111111;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* Header Section */
+header {
+    background-color: black;
+    padding: 25px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    color: gold;
+    font-size: 30px;
+    letter-spacing: 2px;
+}
+
+/* Navigation Section */
+nav a {
+    color: gold;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* Home Section */
+#home {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: #181818;
+}
+
+#home h2 {
+    color: gold;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+#home h3 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+#home p {
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.button {
+    background-color: gold;
+    color: black;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Common Section Styling */
+section {
+    padding: 50px 30px;
+    text-align: center;
+}
+
+section h2 {
+    color: gold;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+/* About Section */
+#about {
+    background-color: #202020;
+}
+
+#about p {
+    line-height: 1.8;
+    max-width: 800px;
+    margin: auto;
+}
+
+/* Menu Section */
+#menu {
+    background-color: #111111;
+}
+
+.menu-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.food {
+    background-color: #252525;
+    padding: 25px;
+    border: 1px solid gold;
+    border-radius: 8px;
+}
+
+.food h3 {
+    color: gold;
+    margin-bottom: 15px;
+}
+
+.food p {
+    margin-bottom: 15px;
+}
+
+.food h4 {
+    color: gold;
+}
+
+/* Offers Section */
+#offers {
+    background-color: #202020;
+}
+
+#offers p {
+    margin-bottom: 15px;
+}
+
+#offers h3 {
+    color: gold;
+    margin-top: 20px;
+}
+
+/* Contact Section */
+#contact {
+    background-color: #181818;
+}
+
+#contact p {
+    margin: 12px;
+}
+
+/* Footer Section */
+footer {
+    background-color: black;
+    color: gold;
+    text-align: center;
+    padding: 20px;
+}
